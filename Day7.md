@@ -15,3 +15,15 @@ isOld = false; // boolean data type
 cars = ['bmw','ford','gmc']; // collection data type is called array
 alert(cars[0]); this will return 'bmw'
 `
+```
+x = 5
+if (x > 0){
+console.log("greater");
+} else if (x < 0){
+console.log("less");
+} else {
+console.log("0");
+}
+
+
+```
